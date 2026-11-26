@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Synaplex is a systematic discovery platform designed and operated by Evan Follis. It transforms external sources into typed conjectures, registers falsifiable claims before observation, and publishes findings only when evidence and an accepting decision exist. The system aims to make epistemic state inspectable, exposing research methods, case studies, lineage, and source provenance, while providing machine‑readable JSON projections of its knowledge base.
+Synaplex is a systematic discovery platform that aggregates external sources into typed conjectures, registers falsifiable claims, and publishes findings only when supported by evidence and an accepting decision. It provides a public research system with transparent methodology, case studies, lineage records, and source documentation, aiming to make epistemic state inspectable and reproducible for developers and researchers.
 
-**Areas:** Company · Knowledge · Research · Platform · OpenData
+**Areas:** Company · Discovery · Research · OpenData · Knowledge
 
 ## Synaplex on APIs.io
 
@@ -87,23 +87,22 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://synaplex.ai/)
-- [Documentation](https://synaplex.ai/method/)
 - [GitHub](https://github.com/evanfollis)
 
 ## API Evangelist rating
 
-**Kin Score 5.1** — minimal · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 4.1** — minimal · rubric 0.27.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
 | Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 4.8 |
-| Developer ergonomics | 9.5 |
+| Operational transparency | 5.3 |
+| Developer ergonomics | 0.0 |
 | Access clarity | 0.0 |
 
-**Agent readiness 4.1** — human-only
+**Agent readiness 6.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -118,8 +117,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | — |
-| Consent Identity | signal |
+| Well Known Catalog | yes |
+| Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -129,11 +128,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/synaplex-ai/](https://apis.io/providers/synaplex-ai/).
 
